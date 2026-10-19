@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EssReise – Meine Ernährung</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation / Menu di navigazione -->
+    <header class="site-header">
+
+        <div class="navbar">
+
+            <!-- Logo / Logo dell'app -->
+            <a href="index.html" class="brand">
+                <img src="logo.jfif"
+                     alt="EssReise Logo"
+                     class="logo"
+                     width="45"
+                     height="45">
+
+                <span>EssReise</span>
+            </a>
+
+            <!-- Suche / Barra di ricerca -->
+            <form class="search-bar"
+                  action="index.html"
+                  method="get"
+                  role="search">
+
+                <input
+                    type="search"
+                    name="suche"
+                    placeholder="Lebensmittel suchen..."
+                    aria-label="Lebensmittel suchen"
+                >
+
+                <button type="submit"
+                        aria-label="Suchen">
+                    🔍
+                </button>
+
+            </form>
+
+            <!-- Hamburger-Menü / Menu hamburger -->
+            <details class="menu">
+
+                <summary aria-label="Menü öffnen">
+                    ☰
+                </summary>
+
+                <nav class="menu-content">
+                    <a href="index.html">🏠 Home</a>
+                    <a href="lebensmittel.html">🥗 Lebensmittel</a>
+                    <a href="symptome.html">📝 Symptome</a>
+                    <a href="#kochbuch">📖 Kochbuch</a>
+                    <a href="#bericht">📄 Bericht</a>
+                </nav>
+
+            </details>
+
+        </div>
+
+    </header>
+
+    <main class="container">
+
+        <!-- Begrüssung / Benvenuto -->
+        <section class="welcome">
+
+            <h1>Willkommen bei EssReise!</h1>
+
+            <p>
+                Dein persönlicher Begleiter für eine
+                bewusste Ernährung bei Reizdarmsyndrom.
+            </p>
+
+        </section>
+
+        <!-- Fortschritt / Progresso -->
+        <section class="progress-card">
+
+            <h2>🌱 Meine EssReise</h2>
+
+            <p>
+                Beobachte deine Ernährung und entdecke
+                Schritt für Schritt deine persönliche
+                Verträglichkeit.
+            </p>
+
+            <!-- Tage / Giorni trascorsi -->
+            <div class="journey-days">
+                📅 Tag 12 deiner EssReise
+            </div>
+
+            <!-- Fortschrittsanzeige / Barra di progresso -->
+            <div class="progress-info">
+                <span>Dein Fortschritt</span>
+                <span>40% (Demo)</span>
+            </div>
+
+            <div class="progress-bar"
+                 role="progressbar"
+                 aria-label="Demonstrationsfortschritt"
+                 aria-valuenow="40"
+                 aria-valuemin="0"
+                 aria-valuemax="100">
+
+                <div class="progress-fill"></div>
+
+            </div>
+
+            <p class="small-text">
+                Die Werte sind Beispieldaten für die Demo.
+            </p>
+
+            <a href="#funktionen" class="button">
+                EssReise entdecken →
+            </a>
+
+        </section>
+
+        <!-- Ampelsystem / Sistema a semaforo -->
+        <section class="section">
+
+            <h2>Meine Lebensmittelübersicht</h2>
+
+            <p class="description">
+                Deine persönliche Einschätzung der
+                bisher erfassten Lebensmittel.
+            </p>
+
+            <div class="stats">
+
+                <!-- Grün / Verde -->
+                <div class="stat-card green">
+                    <h2>4</h2>
+                    <p>🟢 Passt</p>
+                </div>
+
+                <!-- Orange / Arancione -->
+                <div class="stat-card orange">
+                    <h2>2</h2>
+                    <p>🟠 Passt nicht</p>
+                </div>
+
+                <!-- Grau / Grigio -->
+                <div class="stat-card gray">
+                    <h2>100</h2>
+                    <p>⚪ Noch offen</p>
+                </div>
+
+            </div>
+
+            <p class="small-text">
+                Beispieldaten für den Demonstrationsprototyp.
+            </p>
+
+        </section>
+
+        <!-- Funktionen / Funzionalità -->
+        <section class="section" id="funktionen">
+
+            <h2>Was möchtest du machen?</h2>
+
+            <p class="description">
+                Wähle eine Funktion aus, um deine
+                Ernährung besser zu dokumentieren.
+            </p>
+
+            <div class="features">
+
+                <!-- Lebensmittel / Alimenti -->
+                <article class="feature-card">
+
+                    <div class="icon">🥗</div>
+
+                    <h3>Lebensmittel</h3>
+
+                    <p>
+                        Lebensmittel nach deiner persönlichen
+                        Verträglichkeit kategorisieren.
+                    </p>
+
+                    <a href="lebensmittel.html">
+                        Öffnen →
+                    </a>
+
+                </article>
+
+                <!-- Symptome / Sintomi -->
+                <article class="feature-card">
+
+                    <div class="icon">📝</div>
+
+                    <h3>Symptome</h3>
+
+                    <p>
+                        Bauchschmerzen, Blähungen
+                        und weitere Beschwerden
+                        jederzeit dokumentieren.
+                    </p>
+
+                    <a href="symptome.html">
+                        Öffnen →
+                    </a>
+
+                </article>
+
+                <!-- Kochbuch / Ricettario -->
+                <article class="feature-card" id="kochbuch">
+
+                    <div class="icon">📖</div>
+
+                    <h3>Kochbuch</h3>
+
+                    <p>
+                        Entdecke passende Rezeptideen
+                        und verwalte deine Lieblingsrezepte.
+                    </p>
+
+                    <div class="cookbook-buttons">
+
+                        <span class="cookbook-tag">
+                            Gekocht (12)
+                        </span>
+
+                        <span class="cookbook-tag">
+                            Abgespeichert (8)
+                        </span>
+
+                    </div>
+
+                    <a href="#kochbuch-info" class="cookbook-link">
+                        Zum Kochbuch →
+                    </a>
+
+                    <p id="kochbuch-info" class="small-text">
+                        Kochbuch-Demoseite folgt.
+                    </p>
+
+                </article>
+
+                <!-- Bericht / Report -->
+                <article class="feature-card" id="bericht">
+
+                    <div class="icon">📄</div>
+
+                    <h3>Bericht</h3>
+
+                    <p>
+                        Ernährung, Lebensmittelmengen
+                        und Symptome für Arzt oder
+                        Ernährungsberatung zusammenfassen.
+                    </p>
+
+                    <span class="planned">
+                        Geplant
+                    </span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Medizinischer Hinweis / Avvertenza medica -->
+        <section class="notice">
+
+            <strong>Hinweis:</strong>
+
+            EssReise unterstützt die persönliche
+            Dokumentation von Ernährung und Beschwerden.
+            Die Anwendung ersetzt keine medizinische
+            Beratung oder Behandlung.
+
+        </section>
+
+    </main>
+
+    <!-- Footer / Piè di pagina -->
+    <footer>
+        <p>
+            © 2026 EssReise – ZHAW PM3 Demonstrationsprototyp
+        </p>
+    </footer>
+
+</body>
+</html>
