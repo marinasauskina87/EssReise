@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EssReise – Meine Ernährung</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="navbar">
+
+        <!-- Logo / Logo dell'app -->
+        <a href="index.html" class="brand">
+            <img src="logo.jfif"
+                 alt="EssReise Logo"
+                 class="logo"
+                 width="45"
+                 height="45">
+
+            <span>EssReise</span>
+        </a>
+
+        <!-- Suche / Barra di ricerca -->
+        <form class="search-bar"
+              action="index.html"
+              method="get"
+              role="search">
+
+            <input
+                    type="search"
+                    name="suche"
+                    placeholder="Lebensmittel suchen..."
+                    aria-label="Lebensmittel suchen"
+            >
+            <button type="submit"
+                    aria-label="Suchen">
+                🔍
+            </button>
+
+        </form>
+
+        <!-- Hamburger-Menü / Menu hamburger -->
+        <details class="menu">
+
+            <summary aria-label="Menü öffnen">
+                ☰
+            </summary>
+
+            <nav class="menu-content">
+                <a href="index.html">🏠 Home</a>
+                <a href="lebensmittel.html">🥗 Lebensmittel</a>
+                <a href="symptome.html">📝 Symptome</a>
+                <a href="kochbuch.html">📖 Kochbuch</a>
+                <a href="bericht.html">📄 Bericht</a>
+            </nav>
+
+        </details>
+
+    </div>
+    <div>
+        <!-- Kochbuch / Ricettario -->
+        <article class="feature-card" id="kochbuch">
+            <h2>Kochbuch</h2>
+
+            <p>
+                Entdecke passende Rezeptideen
+                und verwalte deine Lieblingsrezepte.
+            </p>
+
+            <div class="cookbook-buttons">
+
+                        <span class="cookbook-tag">
+                            Gekocht (12)
+                        </span>
+
+                        <span class="cookbook-tag">
+                            Abgespeichert (8)
+                        </span>
+
+                        <span class="cookbook-tag">
+                            Meine Rezepte (10)
+                        </span>
+
+            </div>
+
+            <a href="#kochbuch-info" class="cookbook-link">
+                Zum Kochbuch →
+            </a>
+
+            <div class="cookbook-buttons">
+
+                        <span class="cookbook-tag">
+                            Suppen (40)
+                        </span>
+
+                        <span class="cookbook-tag">
+                            Fish (22)
+                        </span>
+
+                        <span class="cookbook-tag">
+                            Fleisch (34)
+                        </span>
+                        <span class="cookbook-tag">
+                            Vegi (45)
+                        </span>
+                        <span class="cookbook-tag">
+                            Vegan (36)
+                        </span>
+                        <span class="cookbook-tag">
+                            Süss (102)
+                        </span>
+
+            </div>
+            <img src="essen.png" alt="Essen" >
+
+        </article>
+
+    </div>
+</header>
+
+</body>
+</html>
