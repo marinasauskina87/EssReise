@@ -300,7 +300,6 @@ img {
 .description {
     color: #657369;
     margin-bottom: 20px;
-    margin-left: 20px;
 }
 
 /* ==========================================
@@ -341,7 +340,7 @@ img {
 }
 
 .yellow {
-    background-color: #2B6877;
+    background-color: #D49200;
     color: white;
 }
 
@@ -440,6 +439,67 @@ img {
     color: #68786d;
     font-size: 13px;
 }
+/* ==========================================
+   Symptome / ?
+   ========================================== */
+.symptome-buttons{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin-top: 15px;
+    margin-bottom: 18px;
+}
+
+.symptome-button-green {
+    display: inline-block;
+    background-color: #e5f3e9;
+    color: #26784f;
+
+    padding: 10px 25px;
+    border-radius: 9px;
+
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.symptome-button-yellow {
+    display: inline-block;
+    background-color: #e5f3e9;
+    color: darkorange;
+
+    padding: 10px 25px;
+    border-radius: 9px;
+
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.symptome-button-red {
+    display: inline-block;
+    background-color: #e5f3e9;
+    color: #f44336;
+
+    padding: 10px 25px;
+    border-radius: 9px;
+
+    font-size: 24px;
+    font-weight: bold;
+}
+.symptome-button-green-text {
+    display: inline-block;
+    background-color: #e5f3e9;
+    color: #26784f;
+
+    padding: 10px 15px;
+    border-radius: 9px;
+
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+
 
 /* ==========================================
    Medizinischer Hinweis / Avvertenza medica
@@ -567,10 +627,9 @@ footer {
         align-items: center;
     }
     .stats div{
-        max-width: 90%;
+
         align-items: center;
         align-self: center;
-        margin-left: 20px;
     }
     .stat-card {
         padding: 15px;
