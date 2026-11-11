@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EssReise – Glossar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="navbar">
+
+        <!-- Logo / Logo dell'app -->
+        <a href="index.html" class="brand">
+            <img src="logo.jfif"
+                 alt="EssReise Logo"
+                 class="logo"
+                 width="45"
+                 height="45">
+
+            <span>EssReise</span>
+        </a>
+
+        <!-- Suche / Barra di ricerca -->
+        <form class="search-bar"
+              action="index.html"
+              method="get"
+              role="search">
+
+            <input
+                    type="search"
+                    name="suche"
+                    placeholder="Lebensmittel suchen..."
+                    aria-label="Lebensmittel suchen"
+            >
+            <button type="submit"
+                    aria-label="Suchen">
+                🔍
+            </button>
+
+        </form>
+
+        <!-- Hamburger-Menü / Menu hamburger -->
+        <details class="menu">
+
+            <summary aria-label="Menü öffnen">
+                ☰
+            </summary>
+
+            <nav class="menu-content">
+                <a href="index.html">🏠 Home</a>
+                <a href="lebensmittel.html">🥗 Lebensmittel</a>
+                <a href="symptome.html">📝 Symptome</a>
+                <a href="kochbuch.html">📖 Kochbuch</a>
+                <a href="bericht.html">📄 Bericht</a>
+                <a href="glossar.html">🔎 Glossar</a>
+                <a href="medikamente.html">💊 Medikamente</a>
+            </nav>
+
+        </details>
+
+    </div>
+    </header>
+     
+    <main class="container">
+    <div>
+        <!-- Glossar -->
+        <article class="feature-card" id="glossar">
+
+            <!-- --------------------------------------------------- -->
+            <h2>Glossar</h2>
+
+            <p>
+                Hier findest du kurze Erklärungen zu Begriffen,
+                die dir auf deiner EssReise begegnen.
+                Klicke auf einen Begriff, um mehr zu erfahren.
+            </p>
+
+            <details>
+                <summary>FODMAP</summary>
+                <p>
+                    FODMAP bezeichnet bestimmte kurzkettige
+                    Kohlenhydrate und Zuckeralkohole, die im
+                    Dünndarm schlecht aufgenommen werden können.
+                    Sie können bei Menschen mit Reizdarmsyndrom
+                    Beschwerden auslösen.
+                </p>
+            </details>
+
+            <hr>
+
+            <details>
+                <summary>Lebensmittel-Ampel</summary>
+                <p>
+                    Die Lebensmittel-Ampel zeigt deine persönliche
+                    Einschätzung eines Lebensmittels:
+                    Allergien, Passt nicht, Unter Verdacht,
+                    Passt oder Noch offen.
+                </p>
+                <p>
+                    Die Einordnung basiert auf deinen Angaben.
+                    Sie bestätigt keine Allergie und ersetzt
+                    keine medizinische Abklärung.
+                </p>
+            </details>
+
+            <hr>
+
+            <details>
+                <summary>Reizdarmsyndrom (RDS)</summary>
+                <p>
+                    Beim Reizdarmsyndrom treten wiederkehrende
+                    Bauchschmerzen und Veränderungen des
+                    Stuhlgangs auf. Dazu können Durchfall,
+                    Verstopfung oder beides gehören.
+                </p>
+            </details>
+
+            <hr>
+
+            <details>
+                <summary>Symptomtagebuch</summary>
+                <p>
+                    Im Symptomtagebuch dokumentierst du deine
+                    Beschwerden und ihren Zeitpunkt. Zusammen
+                    mit deinen Ernährungseinträgen hilft es dir,
+                    mögliche Zusammenhänge zu beobachten.
+                </p>
+            </details>
+
+            <p>
+                <b>Weitere Informationen:</b>
+                <a href="https://www.monashfodmap.com/about-fodmap-and-ibs/frequently-asked-questions/">
+                    FODMAP – Monash University
+                </a>
+                und
+                <a href="https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome">
+                    Reizdarmsyndrom – NIDDK
+                </a>
+                (englisch).
+            </p>
+
+        </article>
+    </div>
+</main>
+</body>
+</html>
