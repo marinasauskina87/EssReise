@@ -1,119 +1,193 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>EssReise – Meine Ernährung</title>
+
+    <!-- DE: Design der Anwendung -->
+    <!-- IT: Stile dell'applicazione -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- DE: JavaScript für API und Bewertungen -->
+    <!-- IT: JavaScript per API e valutazioni -->
+    <script src="lebensmittel.js" defer></script>
 </head>
+
 <body>
-<header>
-    <div class="navbar">
 
-        <!-- Logo / Logo dell'app -->
-        <a href="index.html" class="brand">
-            <img src="logo.jfif"
-                 alt="EssReise Logo"
-                 class="logo"
-                 width="45"
-                 height="45">
+    <!-- DE: Kopfbereich und Navigation -->
+    <!-- IT: Intestazione e navigazione -->
+    <header>
+        <div class="navbar">
 
-            <span>EssReise</span>
-        </a>
+            <a href="index.html" class="brand">
+                <img
+                    src="logo.jfif"
+                    alt="EssReise Logo"
+                    class="logo"
+                    width="45"
+                    height="45"
+                >
+                <span>EssReise</span>
+            </a>
 
-        <!-- Suche / Barra di ricerca -->
-        <form class="search-bar"
-              action="index.html"
-              method="get"
-              role="search">
-
-            <input
+            <!-- DE: Suche über Open Food Facts -->
+            <!-- IT: Ricerca tramite Open Food Facts -->
+            <form
+                id="search-form"
+                class="search-bar"
+                role="search"
+            >
+                <input
                     type="search"
-                    name="suche"
+                    id="search-input"
                     placeholder="Lebensmittel suchen..."
                     aria-label="Lebensmittel suchen"
-            >
-            <button type="submit"
-                    aria-label="Suchen">
-                🔍
-            </button>
+                    minlength="2"
+                    required
+                >
 
-        </form>
+                <button type="submit" aria-label="Suchen">
+                    🔍
+                </button>
+            </form>
 
-        <!-- Hamburger-Menü / Menu hamburger -->
-        <details class="menu">
+            <!-- DE: Hamburger-Menü -->
+            <!-- IT: Menu hamburger -->
+            <details class="menu">
+                <summary aria-label="Menü öffnen">
+                    ☰
+                </summary>
 
-            <summary aria-label="Menü öffnen">
-                ☰
-            </summary>
+                <nav class="menu-content">
+                    <a href="index.html">🏠 Home</a>
+                    <a href="lebensmittel.html">🥗 Lebensmittel</a>
+                    <a href="symptome.html">📝 Symptome</a>
+                    <a href="kochbuch.html">📖 Kochbuch</a>
+                    <a href="bericht.html">📄 Bericht</a>
+                </nav>
+            </details>
 
-            <nav class="menu-content">
-                <a href="index.html">🏠 Home</a>
-                <a href="lebensmittel.html">🥗 Lebensmittel</a>
-                <a href="symptome.html">📝 Symptome</a>
-                <a href="kochbuch.html">📖 Kochbuch</a>
-                <a href="bericht.html">📄 Bericht</a>
-            </nav>
+        </div>
+    </header>
 
-        </details>
+    <main class="lebensmittel-container">
 
-    </div>
-
-</header>
-    <div> <!-- Ampelsystem / Sistema a semaforo -->
-        <article class="feature-card" id="lebensmittel">
+        <!-- DE: Persönliche Lebensmittelübersicht -->
+        <!-- IT: Panoramica personale degli alimenti -->
+        <section class="feature-card">
 
             <h2>Meine Lebensmittelübersicht</h2>
-
 
             <p class="description">
                 Deine persönliche Einschätzung der
                 bisher erfassten Lebensmittel.
             </p>
 
+            <!-- DE: Dynamische Kategorien -->
+            <!-- IT: Categorie aggiornate automaticamente -->
             <div class="stats">
 
-                <!-- Rot / ? -->
                 <div class="stat-card red">
-                    <h2>2 Allergien</h2>
+                    <h2 id="count-allergien">
+                        0 Allergien
+                    </h2>
                 </div>
 
-                <!-- Orange / Arancione -->
                 <div class="stat-card orange">
-                    <h2>2 Passen nicht</h2>
+                    <h2 id="count-passt-nicht">
+                        0 Passen nicht
+                    </h2>
                 </div>
 
-                <!-- Gelb / ? -->
                 <div class="stat-card yellow">
-                    <h2>5 Unter Verdacht</h2>
+                    <h2 id="count-verdacht">
+                        0 Unter Verdacht
+                    </h2>
                 </div>
 
-
-                <!-- Grün / Verde -->
                 <div class="stat-card green">
-                    <h2 id="passen">4 Passen</h2>
+                    <h2 id="count-passt">
+                        0 Passen
+                    </h2>
                 </div>
 
-
-                <!-- Grau / Grigio -->
                 <div class="stat-card gray">
-                    <h2>100 Noch offen</h2>
+                    <h2 id="count-offen">
+                        0 Noch offen
+                    </h2>
                 </div>
-
-                <br>
-                <br>
-
-
 
             </div>
 
+            <p class="small-note">
+                Die Zahlen zeigen deine gespeicherten
+                Lebensmittelbewertungen.
+            </p>
 
-        </article>
-    </div>
+        </section>
 
+        <!-- DE: Gespeicherte Lebensmittel -->
+        <!-- IT: Alimenti salvati -->
+        <section class="feature-card">
 
+            <h2>Meine gespeicherten Lebensmittel</h2>
 
+            <p class="description">
+                Hier findest du deine bereits bewerteten
+                Lebensmittel.
+            </p>
+
+            <div id="saved-products"></div>
+
+        </section>
+
+        <!-- DE: Suchergebnisse der API -->
+        <!-- IT: Risultati della ricerca API -->
+        <section
+            id="search-section"
+            class="feature-card search-results-section"
+            hidden
+        >
+
+            <h2>Suchergebnisse</h2>
+
+            <p
+                id="search-status"
+                class="description"
+                role="status"
+                aria-live="polite"
+            ></p>
+
+            <div
+                id="product-results"
+                class="product-results"
+            ></div>
+
+            <p class="api-attribution">
+                Produktinformationen:
+                <a
+                    href="https://world.openfoodfacts.org/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Open Food Facts
+                </a>
+            </p>
+
+            <p class="api-disclaimer">
+                Die Produktdaten können unvollständig sein.
+                Die persönliche Verträglichkeit wird
+                nicht automatisch bestimmt.
+            </p>
+
+        </section>
+
+    </main>
 
 </body>
 </html>
