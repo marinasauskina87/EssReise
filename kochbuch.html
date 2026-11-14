@@ -1,124 +1,193 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>EssReise – Meine Ernährung</title>
+    <title>EssReise – Kochbuch</title>
+
+    <!-- DE: Gemeinsames Design der Anwendung -->
+    <!-- IT: Design condiviso dell'applicazione -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- DE: Rezept-Kalkulator -->
+    <!-- IT: Calcolatore delle ricette -->
+    <script src="kochbuch.js" defer></script>
 </head>
+
 <body>
+
 <header>
     <div class="navbar">
 
-        <!-- Logo / Logo dell'app -->
+        <!-- DE: Logo -->
+        <!-- IT: Logo -->
         <a href="index.html" class="brand">
             <img src="logo.jfif"
                  alt="EssReise Logo"
                  class="logo"
                  width="45"
                  height="45">
-
             <span>EssReise</span>
         </a>
 
-        <!-- Suche / Barra di ricerca -->
+        <!-- DE: Suche -->
+        <!-- IT: Ricerca -->
         <form class="search-bar"
               action="index.html"
               method="get"
               role="search">
 
-            <input
-                    type="search"
-                    name="suche"
-                    placeholder="Lebensmittel suchen..."
-                    aria-label="Lebensmittel suchen"
-            >
-            <button type="submit"
-                    aria-label="Suchen">
+            <input type="search"
+                   name="suche"
+                   placeholder="Lebensmittel suchen..."
+                   aria-label="Lebensmittel suchen">
+
+            <button type="submit" aria-label="Suchen">
                 🔍
             </button>
-
         </form>
 
-        <!-- Hamburger-Menü / Menu hamburger -->
+        <!-- DE: Navigation -->
+        <!-- IT: Navigazione -->
         <details class="menu">
-
-            <summary aria-label="Menü öffnen">
-                ☰
-            </summary>
-
+            <summary aria-label="Menü öffnen">☰</summary>
             <nav class="menu-content">
                 <a href="index.html">🏠 Home</a>
                 <a href="lebensmittel.html">🥗 Lebensmittel</a>
                 <a href="symptome.html">📝 Symptome</a>
                 <a href="kochbuch.html">📖 Kochbuch</a>
+                <a href="einkaufsliste.html">🛒 Einkaufsliste</a>
                 <a href="bericht.html">📄 Bericht</a>
+                <a href="glossar.html">🔎 Glossar</a>
+                <a href="medikamente.html">💊 Medikamente</a>
             </nav>
-
         </details>
 
     </div>
-    <div>
-        <!-- Kochbuch / Ricettario -->
-        <article class="feature-card" id="kochbuch">
-            <h2>Kochbuch</h2>
+</header>
 
-            <p>
-                Entdecke passende Rezeptideen
-                und verwalte deine Lieblingsrezepte.
+<main class="kochbuch-container">
+
+    <!-- DE: Bestehende Kochbuch-Übersicht -->
+    <!-- IT: Panoramica originale del ricettario -->
+    <article class="feature-card" id="kochbuch">
+
+        <h2>Kochbuch</h2>
+
+        <p>
+            Entdecke passende Rezeptideen
+            und verwalte deine Lieblingsrezepte.
+        </p>
+
+        <div class="cookbook-buttons">
+            <span class="cookbook-tag">Gekocht (12)</span>
+            <span class="cookbook-tag">Abgespeichert (8)</span>
+            <span class="cookbook-tag">Meine Rezepte (10)</span>
+        </div>
+
+        <a href="#kochbuch-info" class="cookbook-link">
+            Zum Kochbuch →
+        </a>
+
+        <div class="cookbook-buttons">
+            <span class="cookbook-tag">Suppen (40)</span>
+            <span class="cookbook-tag">Fish (22)</span>
+            <span class="cookbook-tag">Fleisch (34)</span>
+            <span class="cookbook-tag">Vegi (45)</span>
+            <span class="cookbook-tag">Vegan (36)</span>
+            <span class="cookbook-tag">Süss (102)</span>
+        </div>
+
+        <img src="essen.png"
+             alt="Verschiedene Gerichte"
+             class="kochbuch-image">
+    </article>
+
+    <!-- DE: Rezept mit Mengenberechnung -->
+    <!-- IT: Ricetta con calcolo delle quantità -->
+    <section class="feature-card" id="kochbuch-info">
+
+        <h2>🍽️ Rezept-Kalkulator</h2>
+
+        <p>
+            Wähle die Anzahl der Personen.
+            Die Zutatenmengen werden automatisch angepasst.
+        </p>
+
+        <div class="rezept-card">
+
+            <h3>Reis mit Hähnchen und Karotten</h3>
+
+            <p class="rezept-hinweis">
+                Beispielrezept zur Demonstration des Kalkulators.
+                Die individuelle Verträglichkeit kann variieren.
             </p>
 
-            <div class="cookbook-buttons">
+            <!-- DE: Personenanzahl auswählen -->
+            <!-- IT: Selezionare il numero di persone -->
+            <div class="personen-auswahl">
 
-                        <span class="cookbook-tag">
-                            Gekocht (12)
-                        </span>
+                <label for="personen">
+                    <strong>Anzahl Personen:</strong>
+                </label>
 
-                        <span class="cookbook-tag">
-                            Abgespeichert (8)
-                        </span>
+                <button type="button"
+                        id="personen-minus"
+                        aria-label="Eine Person weniger">
+                    −
+                </button>
 
-                        <span class="cookbook-tag">
-                            Meine Rezepte (10)
-                        </span>
+                <input type="number"
+                       id="personen"
+                       min="1"
+                       max="10"
+                       step="1"
+                       value="2">
 
+                <button type="button"
+                        id="personen-plus"
+                        aria-label="Eine Person mehr">
+                    +
+                </button>
             </div>
 
-            <a href="#kochbuch-info" class="cookbook-link">
-                Zum Kochbuch →
-            </a>
+            <h3>Zutaten</h3>
 
-            <div class="cookbook-buttons">
+            <ul class="zutaten-liste">
+                <li>
+                    Reis:
+                    <strong id="menge-reis">200 g</strong>
+                </li>
+                <li>
+                    Hähnchenbrust:
+                    <strong id="menge-haehnchen">300 g</strong>
+                </li>
+                <li>
+                    Karotten:
+                    <strong id="menge-karotten">200 g</strong>
+                </li>
+                <li>
+                    Olivenöl:
+                    <strong id="menge-oel">20 ml</strong>
+                </li>
+            </ul>
 
-                        <span class="cookbook-tag">
-                            Suppen (40)
-                        </span>
+            <h3>Zubereitung</h3>
 
-                        <span class="cookbook-tag">
-                            Fish (22)
-                        </span>
+            <ol class="zubereitung-liste">
+                <li>Reis nach Packungsanleitung kochen.</li>
+                <li>Karotten waschen und klein schneiden.</li>
+                <li>Hähnchenbrust vollständig durchgaren.</li>
+                <li>Alles mit Olivenöl zubereiten und servieren.</li>
+            </ol>
 
-                        <span class="cookbook-tag">
-                            Fleisch (34)
-                        </span>
-                        <span class="cookbook-tag">
-                            Vegi (45)
-                        </span>
-                        <span class="cookbook-tag">
-                            Vegan (36)
-                        </span>
-                        <span class="cookbook-tag">
-                            Süss (102)
-                        </span>
+        </div>
 
-            </div>
-            <img src="essen.png" alt="Essen" >
+    </section>
 
-        </article>
-
-    </div>
-</header>
+</main>
 
 </body>
 </html>
