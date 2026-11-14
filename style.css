@@ -1,4 +1,3 @@
-
 /* ==========================================
    EssReise - Responsive CSS
    ZHAW PM3 Demonstrationsprototyp
@@ -1131,4 +1130,162 @@ footer {
     .remove-button {
         padding: 9px;
     }
+}
+
+/* DE: Layout des Rezept-Kalkulators */
+/* IT: Layout del calcolatore delle ricette */
+
+.kochbuch-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.kochbuch-container .feature-card {
+    margin-bottom: 25px;
+}
+
+.kochbuch-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-top: 20px;
+    border-radius: 12px;
+}
+
+.rezept-card {
+    margin-top: 20px;
+    padding: 24px;
+    background: #f7faf5;
+    border: 1px solid #d7e4d3;
+    border-radius: 14px;
+}
+
+.rezept-card h3 {
+    color: #245b22;
+}
+
+.rezept-hinweis {
+    color: #657465;
+    font-size: 0.95rem;
+}
+
+.personen-auswahl {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.personen-auswahl button {
+    width: 44px;
+    height: 44px;
+    border: 1px solid #b8d0b2;
+    border-radius: 10px;
+    background: #e8f2e5;
+    color: #245b22;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.personen-auswahl button:hover {
+    background: #d5e8d0;
+}
+
+.personen-auswahl input {
+    width: 70px;
+    height: 44px;
+    border: 1px solid #b8d0b2;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.zutaten-liste {
+    padding-left: 24px;
+    line-height: 2;
+}
+
+.zutaten-liste strong {
+    color: #245b22;
+}
+
+.zubereitung-liste {
+    padding-left: 24px;
+    line-height: 1.9;
+}
+
+
+/* DE: Foto-Tagebuch – Eingabefelder */
+/* IT: Diario fotografico – campi di inserimento */
+.foto-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 18px 0;
+}
+
+.foto-field label {
+    font-weight: 600;
+    color: #24551c;
+}
+
+.foto-field input,
+.foto-field textarea {
+    width: 100%;
+    max-width: 600px;
+    padding: 12px;
+    border: 1px solid #c7d8c7;
+    border-radius: 8px;
+    font: inherit;
+    box-sizing: border-box;
+}
+
+.foto-button {
+    background: #28672b;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font: inherit;
+}
+
+.foto-entry {
+    margin-top: 20px;
+    padding: 18px;
+    border: 1px solid #d4e4d1;
+    border-radius: 12px;
+    background: #f6faf5;
+}
+
+.foto-preview {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    max-height: 300px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.foto-remove {
+    background: #fff2f0;
+    color: #a52b27;
+    border: 1px solid #e7c3bf;
+    border-radius: 8px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font: inherit;
+}
+
+.foto-note {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #66756a;
+}
+
+#foto-status {
+    margin-top: 12px;
+    color: #24551c;
 }
