@@ -3,10 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>EssReise – Bericht und Foto-Tagebuch</title>
+    <title>EssReise – Bericht</title>
     <link rel="stylesheet" href="style.css">
-    <script src="bericht.js" defer></script>
 </head>
 
 <body>
@@ -38,14 +36,17 @@
 
         <details class="menu">
             <summary aria-label="Menü öffnen">☰</summary>
-
+            <!-- DE: Hauptnavigation -->
+            <!-- IT: Navigazione principale -->
             <nav class="menu-content">
                 <a href="index.html">🏠 Home</a>
                 <a href="lebensmittel.html">🥗 Lebensmittel</a>
                 <a href="symptome.html">📝 Symptome</a>
                 <a href="kochbuch.html">📖 Kochbuch</a>
+                <a href="rezept-kalkulator.html">🍽️ Rezept-Kalkulator</a>
                 <a href="einkaufsliste.html">🛒 Einkaufsliste</a>
                 <a href="bericht.html">📄 Bericht</a>
+                <a href="foto-tagebuch.html">📷 Foto-Tagebuch</a>
                 <a href="glossar.html">🔎 Glossar</a>
                 <a href="medikamente.html">💊 Medikamente</a>
             </nav>
@@ -54,9 +55,10 @@
     </div>
 </header>
 
+
 <main>
-    <!-- DE: Bestehender Bericht-Bereich -->
-    <!-- IT: Sezione report originale -->
+    <!-- DE: Bericht für medizinisches Fachpersonal -->
+    <!-- IT: Report per il personale sanitario -->
     <article class="feature-card" id="bericht">
         <h2>Bericht für Fachpersonal erstellen</h2>
 
@@ -80,55 +82,7 @@
             Deine PDF-Datei direkt nach der Erstellung.
         </p>
     </article>
-
-    <!-- DE: Neues Foto-Tagebuch -->
-    <!-- IT: Nuovo diario fotografico -->
-    <section class="feature-card" id="foto-tagebuch">
-        <h2>📷 Foto-Tagebuch</h2>
-
-        <p>
-            Dokumentiere Deine Mahlzeiten mit einem Foto
-            und einer kurzen Beschreibung.
-        </p>
-
-        <form id="foto-form">
-            <div class="foto-field">
-                <label for="foto-date">Datum</label>
-                <input type="date" id="foto-date" required>
-            </div>
-
-            <div class="foto-field">
-                <label for="foto-file">Foto auswählen</label>
-                <input type="file"
-                       id="foto-file"
-                       accept="image/*"
-                       required>
-            </div>
-
-            <div class="foto-field">
-                <label for="foto-description">Beschreibung</label>
-                <textarea id="foto-description"
-                          rows="3"
-                          maxlength="500"
-                          placeholder="Was hast Du gegessen?"></textarea>
-            </div>
-
-            <button type="submit" class="foto-button">
-                💾 Eintrag speichern
-            </button>
-
-            <p id="foto-status" role="status" aria-live="polite"></p>
-        </form>
-
-        <h3>Meine Foto-Einträge</h3>
-        <div id="foto-list"></div>
-
-        <p class="foto-note">
-            Die Fotos werden nur lokal in diesem Browser
-            gespeichert. Sie werden nicht automatisch
-            an medizinisches Fachpersonal übermittelt.
-        </p>
-    </section>
 </main>
 </body>
 </html>
+

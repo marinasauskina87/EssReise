@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EssReise – Rezept-Kalkulator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="kochbuch.js" defer></script>
+</head>
+<body>
+
+<header>
+    <div class="navbar">
+        <a href="index.html" class="brand">
+            <img src="logo.jfif" alt="EssReise Logo"
+                 class="logo" width="45" height="45">
+            <span>EssReise</span>
+        </a>
+
+        <form class="search-bar" action="lebensmittel.html"
+              method="get" role="search">
+            <input type="search" name="suche"
+                   placeholder="Lebensmittel suchen..."
+                   aria-label="Lebensmittel suchen">
+            <button type="submit" aria-label="Suchen">🔍</button>
+        </form>
+
+        <details class="menu">
+            <summary aria-label="Menü öffnen">☰</summary>
+            <nav class="menu-content">
+                <a href="index.html">🏠 Home</a>
+                <a href="lebensmittel.html">🥗 Lebensmittel</a>
+                <a href="symptome.html">📝 Symptome</a>
+                <a href="kochbuch.html">📖 Kochbuch</a>
+                <a href="rezept-kalkulator.html">🍽️ Rezept-Kalkulator</a>
+                <a href="einkaufsliste.html">🛒 Einkaufsliste</a>
+                <a href="bericht.html">📄 Bericht</a>
+                <a href="foto-tagebuch.html">📷 Foto-Tagebuch</a>
+                <a href="glossar.html">🔎 Glossar</a>
+                <a href="medikamente.html">💊 Medikamente</a>
+            </nav>
+        </details>
+    </div>
+</header>
+
+<main class="kochbuch-container">
+
+    <!-- DE: Eigenständiger Rezept-Kalkulator -->
+    <!-- IT: Calcolatore delle ricette indipendente -->
+    <section class="feature-card">
+
+        <h2>🍽️ Rezept-Kalkulator</h2>
+
+        <p>
+            Wähle die Anzahl der Personen.
+            Die Zutatenmengen werden automatisch angepasst.
+        </p>
+
+        <div class="rezept-card">
+
+            <h3>Reis mit Hähnchen und Karotten</h3>
+
+            <p class="rezept-hinweis">
+                Beispielrezept zur Demonstration des Kalkulators.
+                Die individuelle Verträglichkeit kann variieren.
+            </p>
+
+            <!-- DE: Personenanzahl -->
+            <!-- IT: Numero di persone -->
+            <div class="personen-auswahl">
+
+                <label for="personen">
+                    <strong>Anzahl Personen:</strong>
+                </label>
+
+                <div class="personen-steuerung">
+                    <button type="button"
+                            id="personen-minus"
+                            aria-label="Eine Person weniger">−</button>
+
+                    <input type="number"
+                           id="personen"
+                           min="1"
+                           max="10"
+                           step="1"
+                           value="2"
+                           aria-label="Anzahl Personen">
+
+                    <button type="button"
+                            id="personen-plus"
+                            aria-label="Eine Person mehr">+</button>
+                </div>
+            </div>
+
+            <h3>Zutaten</h3>
+
+            <ul class="zutaten-liste">
+                <li>Reis: <strong id="menge-reis">200 g</strong></li>
+                <li>Hähnchenbrust: <strong id="menge-haehnchen">300 g</strong></li>
+                <li>Karotten: <strong id="menge-karotten">200 g</strong></li>
+                <li>Olivenöl: <strong id="menge-oel">20 ml</strong></li>
+            </ul>
+
+            <h3>Zubereitung</h3>
+
+            <ol class="zubereitung-liste">
+                <li>Reis nach Packungsanleitung kochen.</li>
+                <li>Karotten waschen und klein schneiden.</li>
+                <li>Hähnchenbrust vollständig durchgaren.</li>
+                <li>Alles mit Olivenöl zubereiten und servieren.</li>
+            </ol>
+
+        </div>
+
+        <p>
+            <a href="kochbuch.html" class="cookbook-link">
+                ← Zurück zum Kochbuch
+            </a>
+        </p>
+
+    </section>
+
+</main>
+</body>
+</html>

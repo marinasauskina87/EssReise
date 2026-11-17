@@ -1,77 +1,54 @@
+
 <!DOCTYPE html>
 <html lang="de">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>EssReise – Kochbuch</title>
-
-    <!-- DE: Gemeinsames Design der Anwendung -->
-    <!-- IT: Design condiviso dell'applicazione -->
     <link rel="stylesheet" href="style.css">
-
-    <!-- DE: Rezept-Kalkulator -->
-    <!-- IT: Calcolatore delle ricette -->
-    <script src="kochbuch.js" defer></script>
 </head>
-
 <body>
 
 <header>
     <div class="navbar">
-
-        <!-- DE: Logo -->
-        <!-- IT: Logo -->
         <a href="index.html" class="brand">
-            <img src="logo.jfif"
-                 alt="EssReise Logo"
-                 class="logo"
-                 width="45"
-                 height="45">
+            <img src="logo.jfif" alt="EssReise Logo"
+                 class="logo" width="45" height="45">
             <span>EssReise</span>
         </a>
 
-        <!-- DE: Suche -->
-        <!-- IT: Ricerca -->
-        <form class="search-bar"
-              action="index.html"
-              method="get"
-              role="search">
-
-            <input type="search"
-                   name="suche"
+        <form class="search-bar" action="lebensmittel.html"
+              method="get" role="search">
+            <input type="search" name="suche"
                    placeholder="Lebensmittel suchen..."
                    aria-label="Lebensmittel suchen">
-
-            <button type="submit" aria-label="Suchen">
-                🔍
-            </button>
+            <button type="submit" aria-label="Suchen">🔍</button>
         </form>
 
-        <!-- DE: Navigation -->
-        <!-- IT: Navigazione -->
         <details class="menu">
             <summary aria-label="Menü öffnen">☰</summary>
+            <!-- DE: Hauptnavigation -->
+            <!-- IT: Navigazione principale -->
             <nav class="menu-content">
                 <a href="index.html">🏠 Home</a>
                 <a href="lebensmittel.html">🥗 Lebensmittel</a>
                 <a href="symptome.html">📝 Symptome</a>
                 <a href="kochbuch.html">📖 Kochbuch</a>
+                <a href="rezept-kalkulator.html">🍽️ Rezept-Kalkulator</a>
                 <a href="einkaufsliste.html">🛒 Einkaufsliste</a>
                 <a href="bericht.html">📄 Bericht</a>
+                <a href="foto-tagebuch.html">📷 Foto-Tagebuch</a>
                 <a href="glossar.html">🔎 Glossar</a>
                 <a href="medikamente.html">💊 Medikamente</a>
             </nav>
         </details>
-
     </div>
 </header>
 
 <main class="kochbuch-container">
 
-    <!-- DE: Bestehende Kochbuch-Übersicht -->
-    <!-- IT: Panoramica originale del ricettario -->
+    <!-- DE: Kochbuch-Übersicht -->
+    <!-- IT: Panoramica del ricettario -->
     <article class="feature-card" id="kochbuch">
 
         <h2>Kochbuch</h2>
@@ -87,10 +64,6 @@
             <span class="cookbook-tag">Meine Rezepte (10)</span>
         </div>
 
-        <a href="#kochbuch-info" class="cookbook-link">
-            Zum Kochbuch →
-        </a>
-
         <div class="cookbook-buttons">
             <span class="cookbook-tag">Suppen (40)</span>
             <span class="cookbook-tag">Fish (22)</span>
@@ -103,91 +76,18 @@
         <img src="essen.png"
              alt="Verschiedene Gerichte"
              class="kochbuch-image">
-    </article>
 
-    <!-- DE: Rezept mit Mengenberechnung -->
-    <!-- IT: Ricetta con calcolo delle quantità -->
-    <section class="feature-card" id="kochbuch-info">
-
-        <h2>🍽️ Rezept-Kalkulator</h2>
-
+        <!-- DE: Link zum separaten Rezept-Kalkulator -->
+        <!-- IT: Collegamento al calcolatore separato -->
         <p>
-            Wähle die Anzahl der Personen.
-            Die Zutatenmengen werden automatisch angepasst.
+            <a href="rezept-kalkulator.html"
+               class="cookbook-link">
+                🍽️ Zum Rezept-Kalkulator →
+            </a>
         </p>
 
-        <div class="rezept-card">
-
-            <h3>Reis mit Hähnchen und Karotten</h3>
-
-            <p class="rezept-hinweis">
-                Beispielrezept zur Demonstration des Kalkulators.
-                Die individuelle Verträglichkeit kann variieren.
-            </p>
-
-            <!-- DE: Personenanzahl auswählen -->
-            <!-- IT: Selezionare il numero di persone -->
-            <div class="personen-auswahl">
-
-                <label for="personen">
-                    <strong>Anzahl Personen:</strong>
-                </label>
-
-                <button type="button"
-                        id="personen-minus"
-                        aria-label="Eine Person weniger">
-                    −
-                </button>
-
-                <input type="number"
-                       id="personen"
-                       min="1"
-                       max="10"
-                       step="1"
-                       value="2">
-
-                <button type="button"
-                        id="personen-plus"
-                        aria-label="Eine Person mehr">
-                    +
-                </button>
-            </div>
-
-            <h3>Zutaten</h3>
-
-            <ul class="zutaten-liste">
-                <li>
-                    Reis:
-                    <strong id="menge-reis">200 g</strong>
-                </li>
-                <li>
-                    Hähnchenbrust:
-                    <strong id="menge-haehnchen">300 g</strong>
-                </li>
-                <li>
-                    Karotten:
-                    <strong id="menge-karotten">200 g</strong>
-                </li>
-                <li>
-                    Olivenöl:
-                    <strong id="menge-oel">20 ml</strong>
-                </li>
-            </ul>
-
-            <h3>Zubereitung</h3>
-
-            <ol class="zubereitung-liste">
-                <li>Reis nach Packungsanleitung kochen.</li>
-                <li>Karotten waschen und klein schneiden.</li>
-                <li>Hähnchenbrust vollständig durchgaren.</li>
-                <li>Alles mit Olivenöl zubereiten und servieren.</li>
-            </ol>
-
-        </div>
-
-    </section>
+    </article>
 
 </main>
-
 </body>
 </html>

@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EssReise – Foto-Tagebuch</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="foto-tagebuch.js" defer></script>
+</head>
+
+<body>
+<header>
+    <div class="navbar">
+
+        <!-- DE: Logo und Navigation -->
+        <!-- IT: Logo e navigazione -->
+        <a href="index.html" class="brand">
+            <img src="logo.jfif"
+                 alt="EssReise Logo"
+                 class="logo"
+                 width="45"
+                 height="45">
+            <span>EssReise</span>
+        </a>
+
+        <!-- DE: Lebensmittelsuche -->
+        <!-- IT: Ricerca alimenti -->
+        <form class="search-bar"
+              action="lebensmittel.html"
+              method="get"
+              role="search">
+
+            <input type="search"
+                   name="suche"
+                   placeholder="Lebensmittel suchen..."
+                   aria-label="Lebensmittel suchen">
+
+            <button type="submit"
+                    aria-label="Suchen">🔍</button>
+        </form>
+
+        <!-- DE: Hamburger-Menü -->
+        <!-- IT: Menu hamburger -->
+        <details class="menu">
+            <summary aria-label="Menü öffnen">☰</summary>
+
+            <nav class="menu-content">
+                <a href="index.html">🏠 Home</a>
+                <a href="lebensmittel.html">🥗 Lebensmittel</a>
+                <a href="symptome.html">📝 Symptome</a>
+                <a href="kochbuch.html">📖 Kochbuch</a>
+                <a href="rezept-kalkulator.html">🍽️ Rezept-Kalkulator</a>
+                <a href="einkaufsliste.html">🛒 Einkaufsliste</a>
+                <a href="bericht.html">📄 Bericht</a>
+                <a href="foto-tagebuch.html">📷 Foto-Tagebuch</a>
+                <a href="glossar.html">🔎 Glossar</a>
+                <a href="medikamente.html">💊 Medikamente</a>
+            </nav>
+        </details>
+
+    </div>
+</header>
+
+<main>
+    <!-- DE: Eigenständiges Foto-Tagebuch -->
+    <!-- IT: Diario fotografico indipendente -->
+    <section class="feature-card" id="foto-tagebuch">
+
+        <h2>📷 Foto-Tagebuch</h2>
+
+        <p>
+            Dokumentiere Deine Mahlzeiten mit einem Foto.
+            Du kannst Datum und Uhrzeit anpassen
+            und optional eine Beschreibung hinzufügen.
+        </p>
+
+        <form id="foto-form">
+
+            <div class="foto-field">
+                <label for="foto-date">Datum</label>
+                <input type="date"
+                       id="foto-date"
+                       required>
+            </div>
+
+            <!-- DE: Uhrzeit manuell anpassbar -->
+            <!-- IT: Ora modificabile manualmente -->
+            <div class="foto-field">
+                <label for="foto-time">Uhrzeit</label>
+                <input type="time"
+                       id="foto-time"
+                       required>
+            </div>
+
+            <div class="foto-field">
+                <label for="foto-file">Foto auswählen</label>
+                <input type="file"
+                       id="foto-file"
+                       accept="image/*"
+                       required>
+            </div>
+
+            <!-- DE: Freiwillige Beschreibung -->
+            <!-- IT: Descrizione facoltativa -->
+            <div class="foto-field">
+                <label for="foto-description">
+                    Beschreibung (optional)
+                </label>
+
+                <textarea id="foto-description"
+                          rows="3"
+                          maxlength="500"
+                          placeholder="Was hast Du gegessen?"></textarea>
+            </div>
+
+            <button type="submit" class="foto-button">
+                💾 Eintrag speichern
+            </button>
+
+            <p id="foto-status"
+               role="status"
+               aria-live="polite"></p>
+        </form>
+
+        <h3>Meine Foto-Einträge</h3>
+        <div id="foto-list"></div>
+
+        <p class="foto-note">
+            Die Fotos werden nur lokal in diesem Browser
+            gespeichert. Sie werden nicht automatisch
+            an medizinisches Fachpersonal übermittelt.
+        </p>
+
+    </section>
+</main>
+
+</body>
+</html>
