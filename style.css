@@ -1289,3 +1289,68 @@ footer {
     margin-top: 12px;
     color: #24551c;
 }
+
+
+/* DE: Responsives Layout für den Rezept-Kalkulator */
+/* IT: Layout adattabile per il calcolatore delle ricette */
+
+.personen-auswahl {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.personen-steuerung {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 10px;
+    max-width: 100%;
+}
+
+.personen-steuerung button {
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.personen-steuerung input {
+    flex: 0 0 64px;
+    width: 64px;
+    min-width: 0;
+    height: 44px;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    .personen-auswahl {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .personen-steuerung {
+        flex-wrap: nowrap;
+        gap: 8px;
+    }
+
+    .personen-steuerung button {
+        flex-basis: 44px;
+    }
+
+    .personen-steuerung input {
+        flex-basis: 60px;
+        width: 60px;
+    }
+
+    .rezept-card {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+}
