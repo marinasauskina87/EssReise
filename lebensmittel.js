@@ -18,8 +18,7 @@ const savedProducts = document.getElementById("saved-products");
 
 // DE: Konfiguration
 // IT: Configurazione
-const API_URL =
-    "https://world.openfoodfacts.org/cgi/search.pl";
+const API_URL = "https://world.openfoodfacts.org/cgi/search.pl";
 
 const STORAGE_KEY = "essreise_food_ratings_v2";
 const MAX_PRODUCTS = 12;
@@ -234,8 +233,7 @@ function createRatingSelect(product) {
 }
 
 // ==========================================
-// Gespeicherte Produkte
-// Prodotti salvati
+// Gespeicherte Produkte / Prodotti salvati
 // ==========================================
 
 function displaySavedProducts() {
@@ -294,6 +292,7 @@ function displaySavedProducts() {
         );
 
         select.value = product.category;
+
         select.setAttribute(
             "aria-label",
             "Kategorie ändern für " + product.name
@@ -326,6 +325,8 @@ function displaySavedProducts() {
 // Open Food Facts API
 // ==========================================
 
+// DE: Suchformular verarbeiten
+// IT: Gestisce il modulo di ricerca
 searchForm.addEventListener("submit", async function (event) {
 
     event.preventDefault();
@@ -535,3 +536,23 @@ function displayProducts(products) {
 // IT: Mostra i dati salvati all'avvio
 updateCounters();
 displaySavedProducts();
+
+// ==========================================
+// NEU: Suche aus anderen Seiten
+// NUOVO: Ricerca dalle altre pagine
+// ==========================================
+
+// DE: Suchbegriff aus der URL lesen
+// IT: Legge il termine cercato dall'URL
+const urlParams = new URLSearchParams(window.location.search);
+const suchbegriff = urlParams.get("suche");
+
+// DE: Automatische Suche starten
+// IT: Avvia automaticamente la ricerca
+if (suchbegriff && suchbegriff.trim().length >= 2) {
+
+    const term = suchbegriff.trim();
+
+    searchInput.value = term;
+    searchProducts(term);
+}

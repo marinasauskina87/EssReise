@@ -301,16 +301,13 @@ img {
     margin-bottom: 20px;
 }
 
-/* ==========================================
-   Ampelsystem / Sistema a semaforo
-   ========================================== */
-
+/* DE: Fünf gleich breite Spalten */
+/* IT: Cinque colonne della stessa larghezza */
 .stats {
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 20px));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 10px;
 }
-
 .stat-card {
     min-width: 0;
     text-align: left;
