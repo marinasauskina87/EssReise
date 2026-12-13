@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Partnerbereich für Restaurants bei EssReise.">
+    <title>EssReise – Mein Restaurant</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/index-b2b.css">
+</head>
+<body class="b2b-layout">
+<header class="site-header">
+    <div class="navbar">
+        <a href="index-b2b.html" class="brand">
+            <img src="images/logo.jfif" alt="EssReise Logo" class="logo" width="45" height="45">
+            <span>EssReise</span>
+        </a>
+        <form class="search-bar" action="html/lebensmittel.html" method="get" role="search">
+            <input type="search" name="suche" placeholder="Suchen..." aria-label="Lebensmittel suchen">
+            <button type="submit" aria-label="Suchen">🔍</button>
+        </form>
+        <details class="menu">
+            <summary aria-label="Menü öffnen">☰</summary>
+            <nav class="menu-content" aria-label="Partner-Menü">
+                <a href="html/menu-upload.html">Menü hochladen</a>
+                <a href="index-b2b.html" aria-current="page">Mein Restaurant</a>
+                <a href="html/statistik.html">Statistik</a>
+                <a href="mailto:kontakt@essreise.ch">EssReise kontaktieren</a>
+            </nav>
+        </details>
+    </div>
+</header>
+
+<main class="container b2b-main">
+    <section class="b2b-welcome" aria-label="Restaurant-Übersicht">
+        <a class="b2b-title" href="index-b2b.html">Mein Restaurant</a>
+        <img src="images/avatar_pizza.png" alt="Restaurant-Café" class="b2b-avatar">
+    </section>
+    <nav class="b2b-links" aria-label="Restaurant-Funktionen">
+        <a href="html/menu-upload.html">Menü hochladen</a>
+        <a href="html/statistik.html">Statistik</a>
+        <a href="mailto:kontakt@essreise.ch">EssReise kontaktieren</a>
+    </nav>
+</main>
+
+<footer><p>© 2026 EssReise – ZHAW PM3 Demonstrationsprototyp</p></footer>
+</body>
+</html>
