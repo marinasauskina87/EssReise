@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EssReise – Einkaufsliste</title>
+
+    <!-- DE: Gemeinsames Design -->
+    <!-- IT: Stile condivisi -->
+    <link rel="stylesheet" href="../styles/style.css">
+
+    <!-- DE: Funktionen der Einkaufsliste -->
+    <!-- IT: Funzioni della lista della spesa -->
+    <script src="../script/einkaufsliste.js" defer></script>
+
+    <style>
+        .shopping-container {
+            max-width: 1050px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .shopping-container .feature-card {
+            padding: 30px;
+            background: white;
+            border-radius: 20px;
+            margin-bottom: 25px;
+        }
+
+        .shopping-container h1,
+        .shopping-container h2 {
+            color: #245b24;
+        }
+
+        .shopping-form {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        .shopping-form input,
+        .shopping-form select,
+        .shopping-item input[type="number"] {
+            padding: 12px;
+            border: 1px solid #bdcdbb;
+            border-radius: 8px;
+            font: inherit;
+        }
+
+        .shopping-form input[name="name"] {
+            flex: 2 1 200px;
+        }
+
+        .shopping-form input[name="amount"] {
+            flex: 1 1 100px;
+            min-width: 0;
+        }
+
+        .shopping-form select {
+            flex: 1 1 120px;
+        }
+
+        .shopping-container button {
+            padding: 12px 16px;
+            border: 1px solid #c5d5c1;
+            border-radius: 8px;
+            cursor: pointer;
+            font: inherit;
+            background: #f1f5ef;
+            color: #245b24;
+        }
+
+        .shopping-container button:hover {
+            filter: brightness(0.95);
+        }
+
+        .shopping-container .primary-button {
+            background: #2c6729;
+            color: white;
+        }
+
+        .shopping-container .danger-button {
+            background: #ae403c;
+            color: white;
+        }
+
+        .shopping-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+            padding: 18px 10px;
+            border-bottom: 1px solid #dce6d9;
+        }
+
+        .shopping-product {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            min-width: 0;
+        }
+
+        .shopping-product input[type="checkbox"] {
+            width: 22px;
+            height: 22px;
+            accent-color: #2c6729;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .shopping-product span {
+            overflow-wrap: anywhere;
+        }
+
+        .shopping-item.completed .product-label {
+            text-decoration: line-through;
+            color: #888;
+        }
+
+        .shopping-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .shopping-actions input[type="number"] {
+            width: 100px;
+        }
+
+        .shopping-footer {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .shopping-note {
+            color: #64756a;
+            margin-top: 18px;
+        }
+
+        #shopping-status {
+            min-height: 24px;
+            color: #28662a;
+        }
+
+        @media (max-width: 700px) {
+            .shopping-container {
+                padding: 10px;
+            }
+
+            .shopping-container .feature-card {
+                padding: 18px;
+            }
+
+            .shopping-item {
+                align-items: stretch;
+                flex-direction: column;
+            }
+
+            .shopping-actions {
+                padding-left: 37px;
+            }
+
+            .shopping-actions button {
+                flex: 1;
+            }
+        }
+
+        @media print {
+            header,
+            .shopping-form,
+            .shopping-actions,
+            .shopping-footer,
+            .shopping-note,
+            #shopping-status {
+                display: none !important;
+            }
+
+            .shopping-container,
+            .shopping-container .feature-card {
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+            }
+
+            .shopping-item {
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- DE: Navigation -->
+    <!-- IT: Navigazione -->
+    <header>
+        <div class="navbar">
+
+            <a href="../index.html" class="brand">
+                <img src="../images/logo.jfif"
+                     alt="EssReise Logo"
+                     class="logo"
+                     width="45"
+                     height="45">
+                <span>EssReise</span>
+            </a>
+
+            <details class="menu">
+                <summary aria-label="Menü öffnen">☰</summary>
+                <!-- DE: Hauptnavigation -->
+                <!-- IT: Navigazione principale -->
+                <nav class="menu-content">
+                    <a href="../index.html">🏠 Home</a>
+                    <a href="lebensmittel.html">🥗 Lebensmittel</a>
+                    <a href="symptome.html">📝 Symptome</a>
+                    <a href="kochbuch.html">📖 Kochbuch</a>
+                    <a href="rezept-kalkulator.html">🍽️ Rezept-Kalkulator</a>
+                    <a href="einkaufsliste.html">🛒 Einkaufsliste</a>
+                    <a href="bericht.html">📄 Bericht</a>
+                    <a href="foto-tagebuch.html">📷 Foto-Tagebuch</a>
+                    <a href="glossar.html">🔎 Glossar</a>
+                    <a href="medikamente.html">💊 Medikamente</a>
+                </nav>
+            </details>
+
+        </div>
+    </header>
+
+    <main class="shopping-container">
+
+        <section class="feature-card">
+
+            <h1>🛒 Meine Einkaufsliste</h1>
+
+            <p>
+                Plane deine Einkäufe und behalte
+                alle benötigten Lebensmittel im Blick.
+            </p>
+
+            <h2>Produkt hinzufügen</h2>
+
+            <!-- DE: Formular für neue Produkte -->
+            <!-- IT: Modulo per aggiungere prodotti -->
+            <form id="shopping-form" class="shopping-form">
+
+                <input
+                    type="text"
+                    id="product-name"
+                    name="name"
+                    placeholder="Lebensmittel, z. B. Reis"
+                    aria-label="Produktname"
+                    maxlength="100"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="product-amount"
+                    name="amount"
+                    placeholder="Menge"
+                    aria-label="Menge"
+                    min="0.01"
+                    step="any"
+                    required
+                >
+
+                <select id="product-unit"
+                        name="unit"
+                        aria-label="Einheit">
+                    <option value="g">g</option>
+                    <option value="kg">kg</option>
+                    <option value="ml">ml</option>
+                    <option value="l">l</option>
+                    <option value="Stück">Stück</option>
+                    <option value="Packung">Packung</option>
+                </select>
+
+                <button type="submit" class="primary-button">
+                    + Hinzufügen
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="feature-card">
+
+            <h2>Meine Produkte</h2>
+
+            <p>
+                Markiere die Lebensmittel, die du
+                bereits eingekauft hast.
+            </p>
+
+            <p id="shopping-counter" aria-live="polite"></p>
+
+            <!-- DE: Produkte werden mit JavaScript angezeigt -->
+            <!-- IT: I prodotti vengono mostrati tramite JavaScript -->
+            <div id="shopping-list"></div>
+
+            <div class="shopping-footer">
+
+                <button
+                    type="button"
+                    id="export-pdf"
+                    class="primary-button">
+                    📄 Als PDF exportieren
+                </button>
+
+                <button
+                    type="button"
+                    id="remove-completed">
+                    Erledigte entfernen
+                </button>
+
+                <button
+                    type="button"
+                    id="clear-list"
+                    class="danger-button">
+                    Liste leeren
+                </button>
+
+            </div>
+
+            <p id="shopping-status" role="status"
+               aria-live="polite"></p>
+
+            <p class="shopping-note">
+                Deine Einkaufsliste wird automatisch
+                in diesem Browser gespeichert.
+            </p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

@@ -7,7 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>EssReise – Meine Ernährung</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles/style.css">
 </head>
 
 <body>
@@ -19,7 +19,7 @@
 
             <!-- Logo / Logo dell'app -->
             <a href="index.html" class="brand">
-                <img src="logo.jfif"
+                <img src="images/logo.jfif"
                      alt="EssReise Logo"
                      class="logo"
                      width="45"
@@ -30,7 +30,7 @@
 
             <!-- Suche / Barra di ricerca -->
             <form class="search-bar"
-                  action="lebensmittel.html"
+                  action="html/lebensmittel.html"
                   method="get"
                   role="search">
 
@@ -57,15 +57,15 @@
                     <!-- IT: Navigazione principale -->
                     <nav class="menu-content">
                         <a href="index.html">🏠 Home</a>
-                        <a href="lebensmittel.html">🥗 Lebensmittel</a>
-                        <a href="symptome.html">📝 Symptome</a>
-                        <a href="kochbuch.html">📖 Kochbuch</a>
-                        <a href="rezept-kalkulator.html">🍽️ Rezept-Kalkulator</a>
-                        <a href="einkaufsliste.html">🛒 Einkaufsliste</a>
-                        <a href="bericht.html">📄 Bericht</a>
-                        <a href="foto-tagebuch.html">📷 Foto-Tagebuch</a>
-                        <a href="glossar.html">🔎 Glossar</a>
-                        <a href="medikamente.html">💊 Medikamente</a>
+                        <a href="html/lebensmittel.html">🥗 Lebensmittel</a>
+                        <a href="html/symptome.html">📝 Symptome</a>
+                        <a href="html/kochbuch.html">📖 Kochbuch</a>
+                        <a href="html/rezept-kalkulator.html">🍽️ Rezept-Kalkulator</a>
+                        <a href="html/einkaufsliste.html">🛒 Einkaufsliste</a>
+                        <a href="html/bericht.html">📄 Bericht</a>
+                        <a href="html/foto-tagebuch.html">📷 Foto-Tagebuch</a>
+                        <a href="html/glossar.html">🔎 Glossar</a>
+                        <a href="html/medikamente.html">💊 Medikamente</a>
                     </nav>
             </details>
 
@@ -77,124 +77,27 @@
 
         <!-- Begrüssung / Benvenuto -->
         <section class="welcome">
-
-            <h1>Willkommen bei EssReise!</h1>
-
-            <p>
-                Dein persönlicher Begleiter für eine
-                bewusste Ernährung bei Reizdarmsyndrom.
-            </p>
-
+            <button type="button" class="home-link-button">Meine EssReise</button>
+            <img src="images/avatar3.png" alt="EssReise Avatar" class="avatar">
         </section>
 
-        <!-- Fortschritt / Progresso -->
-        <section class="progress-card">
-
-            <h2>🌱 Meine EssReise</h2>
-
-            <p>
-                Beobachte deine Ernährung und entdecke
-                Schritt für Schritt deine persönliche
-                Verträglichkeit.
-            </p>
-
-            <!-- Tage / Giorni trascorsi -->
-            <div class="journey-days">
-                📅  12. Tag deiner EssReise
-            </div>
-
-            <!-- Fortschrittsanzeige / Barra di progresso -->
-            <div class="progress-info">
-                <span>Dein Fortschritt</span>
-                <span>40% (Demo)</span>
-            </div>
-
-            <div class="progress-bar"
-                 role="progressbar"
-                 aria-label="Demonstrationsfortschritt"
-                 aria-valuenow="40"
-                 aria-valuemin="0"
-                 aria-valuemax="100">
-
-                <div class="progress-fill"></div>
-
-            </div>
-
-
-            <a href="#funktionen" class="button">
-                EssReise entdecken →
-            </a>
-
+        <!-- Buttons / ??? -->
+        <section class="home-links">
+            <a href="html/foto-tagebuch.html">Foto-Report</a>
+            <a href="html/symptome.html">Symptome</a>
+            <a href="#">Packung Scanner</a>
+            <a href="html/einkaufsliste.html">Meine Einkaufsliste</a>
+            <a href="html/kochbuch.html">Kochbuch</a>
+            <a href="#">Tipps und Tricks</a>
+            <a href="#">Partner-Restaurant Menü</a>
+            <a href="html/glossar.html">Glossar</a>
+            <a href="html/medikamente.html">Medikamente</a>
         </section>
 
 
-        <!-- Funktionen / Funzionalità -->
-        <section class="section" id="funktionen">
-
-            <h2>Was möchtest du machen?</h2>
-
-            <p class="description">
-                Wähle eine Funktion aus, um deine
-                Ernährung besser zu dokumentieren.
-            </p>
-
-            <div class="features">
-
-                <!-- Lebensmittel / Alimenti -->
-                <article class="feature-card">
-
-                    <div class="icon">🥗</div>
-
-                    <h3>Lebensmittel</h3>
-
-                    <p>
-                        Lebensmittel nach deiner persönlichen
-                        Verträglichkeit kategorisieren.
-                    </p>
-
-                    <a href="lebensmittel.html">
-                        Öffnen →
-                    </a>
-
-                </article>
-
-                <!-- Symptome / Sintomi -->
-                <article class="feature-card">
-
-                    <div class="icon">📝</div>
-
-                    <h3>Symptome</h3>
-
-                    <p>
-                        Bauchschmerzen, Blähungen
-                        und weitere Beschwerden
-                        jederzeit dokumentieren.
-                    </p>
-
-                    <a href="symptome.html">
-                        Öffnen →
-                    </a>
-
-                </article>
 
 
 
-
-            </div>
-
-        </section>
-
-        <!-- Medizinischer Hinweis / Avvertenza medica -->
-        <section class="notice">
-
-            <strong>Hinweis:</strong>
-
-            EssReise unterstützt die persönliche
-            Dokumentation von Ernährung und Beschwerden.
-            Die Anwendung ersetzt keine medizinische
-            Beratung oder Behandlung.
-
-        </section>
 
     </main>
 
