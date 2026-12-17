@@ -97,9 +97,9 @@ Der Schutz sensibler Gesundheitsdaten hat höchste Priorität (**Privacy-by-Desi
 
 | Name | Rolle | Schwerpunkte |
 | :--- | :--- | :--- |
-| **Natalie Brög** | Marketing & UX | UI/UX-Konzeption, Nutzertests, Community & Partner-Restaurants |
-| **Marina Sauskina** | Management & QM | Projektkoordination, fachliche Qualität, Datenschutz (revDSG) & Regulatorik |
-| **Ivan Vranjes** | Tech Lead & Architektur | React Native, Java Spring Backend, PostgreSQL, APIs & Schweizer Hosting |
+| **Natalie B.** | Marketing & UX | UI/UX-Konzeption, Nutzertests, Community & Partner-Restaurants |
+| **Marina S.** | Management & QM | Projektkoordination, fachliche Qualität, Datenschutz (revDSG) & Regulatorik |
+| **Ivan V.** | Tech Lead & Architektur | React Native, Java Spring Backend, PostgreSQL, APIs & Schweizer Hosting |
 
 ---
 
