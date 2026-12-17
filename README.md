@@ -108,4 +108,4 @@ Der Schutz sensibler Gesundheitsdaten hat höchste Priorität (**Privacy-by-Desi
 EssReise dient ausschliesslich der persönlichen Orientierung und Selbstorganisation im Ernährungsalltag. Die App stellt **keine medizinischen Diagnosen**, gibt keine Therapieempfehlungen und ersetzt keine ärztliche Abklärung oder Ernährungsberatung. Alle Lebensmittel-Einstufungen basieren auf individuellen Eingaben und Erfahrungen der Nutzenden.
 ```[cite: 1, 2]
 
-Wenn du möchtest, dass ich zusätzlich noch Setup-Anweisungen (`npm install`, `./mvnw spring-boot:run`, `docker-compose`) oder eine Lizenz-Sektion ergänze, sag einfach Bescheid!
+
