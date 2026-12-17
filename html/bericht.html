@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EssReise – Bericht</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../styles/style.css">
 </head>
 
 <body>
@@ -13,8 +13,8 @@
 
         <!-- DE: Logo und Navigation -->
         <!-- IT: Logo e navigazione -->
-        <a href="index.html" class="brand">
-            <img src="logo.jfif" alt="EssReise Logo"
+        <a href="../index.html" class="brand">
+            <img src="../images/logo.jfif" alt="EssReise Logo"
                  class="logo" width="45" height="45">
             <span>EssReise</span>
         </a>
@@ -39,7 +39,7 @@
             <!-- DE: Hauptnavigation -->
             <!-- IT: Navigazione principale -->
             <nav class="menu-content">
-                <a href="index.html">🏠 Home</a>
+                <a href="../index.html">🏠 Home</a>
                 <a href="lebensmittel.html">🥗 Lebensmittel</a>
                 <a href="symptome.html">📝 Symptome</a>
                 <a href="kochbuch.html">📖 Kochbuch</a>
@@ -56,24 +56,45 @@
 </header>
 
 
-<main>
-    <!-- DE: Bericht für medizinisches Fachpersonal -->
-    <!-- IT: Report per il personale sanitario -->
-    <article class="feature-card" id="bericht">
-        <h2>Bericht für Fachpersonal erstellen</h2>
 
-        <p>
-            Generiere eine übersichtliche Zusammenfassung
-            Deines Ernährungstagebuchs, Deiner Symptomverläufe
-            und Deiner Ernährungsmatrix für Deinen nächsten
-            Termin bei Deiner ärztlichen Fachkraft oder
-            Ernährungsberatung.
-        </p>
+    <main class="container bericht-container">
 
-        <img src="berichte.png" alt="Bericht" width="100">
+        <section class="bericht-zeitraum" aria-labelledby="zeitraum-title">
+            <h1 id="title">Mein Bericht</h1>
 
-        <p><u>PDF</u></p>
+            <p>
+                Generiere eine übersichtliche Zusammenfassung
+                Deines Ernährungstagebuchs, Deiner Symptomverläufe
+                und Deiner Ernährungsmatrix.
+            </p>
 
+            <h2 id="zeitraum-title">Zeitraum auswählen:</h2>
+
+            <label for="bericht-von">Von:</label>
+            <input id="bericht-von" type="date">
+
+            <label for="bericht-bis">Bis:</label>
+            <input id="bericht-bis" type="date">
+        </section>
+
+        <fieldset class="bericht-inhalte">
+            <legend>Berichtsinhalte</legend>
+
+            <label><input type="checkbox" name="inhalt" value="symptome" checked> Symptome</label>
+            <label><input type="checkbox" name="inhalt" value="tagebuch" checked> Ernährungstagebuch</label>
+            <label><input type="checkbox" name="inhalt" value="bewertungen" checked> Lebensmittelbewertungen</label>
+            <label><input type="checkbox" name="inhalt" value="verlauf" checked> Symptomverlauf</label>
+        </fieldset>
+
+
+        <section class="bericht-vorschau" aria-label="Berichtsvorschau">
+            <span aria-hidden="true">📄</span>
+            <p>Berichtsvorschau</p>
+        </section>
+
+        <button class="bericht-export" type="button">
+            Als PDF exportieren
+        </button>
         <p><strong>Wichtig:</strong></p>
         <p>
             Generierte PDF-Berichte werden dynamisch auf Deinem
@@ -81,8 +102,7 @@
             Servern gespeichert. Bitte sichere oder exportiere
             Deine PDF-Datei direkt nach der Erstellung.
         </p>
-    </article>
-</main>
+    </main>
 </body>
 </html>
 

@@ -1,0 +1,73 @@
+.b2b-layout {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+.b2b-main {
+    flex: 1;
+}
+
+.b2b-main,
+.b2b-main a {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.b2b-welcome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin: 32px 0 16px;
+}
+
+.b2b-title {
+    display: inline-block;
+    padding: 28px 10px;
+    border-radius: 4px;
+    background: #ededed;
+    color: #4a4a4a;
+    font-size: 24px;
+    line-height: 1.4;
+    text-decoration: none;
+}
+
+.b2b-avatar {
+    display: block;
+    width: 110px;
+    height: 110px;
+    flex: 0 0 110px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.b2b-links {
+    display: grid;
+    gap: 12px;
+}
+
+.b2b-links a {
+    display: block;
+    padding: 12px 10px;
+    border-radius: 4px;
+    background: #ededed;
+    color: #4a4a4a;
+    font-size: 24px;
+    line-height: 1.4;
+    text-decoration: none;
+}
+
+.b2b-title:hover,
+.b2b-links a:hover { background: #e5f3e9; }
+
+.b2b-title:focus-visible,
+.b2b-links a:focus-visible { outline: 2px solid #26784f; outline-offset: 2px; }
+
+.b2b-layout footer { margin-top: auto; }
+
+@media (max-width: 700px) {
+    .b2b-welcome { margin-top: 30px; }
+    .b2b-title { padding: 28px 10px; font-size: 24px; }
+    .b2b-avatar { width: 96px; height: 96px; flex-basis: 96px; }
+    .b2b-links a { font-size: 24px; }
+}
