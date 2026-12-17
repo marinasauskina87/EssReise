@@ -106,6 +106,3 @@ Der Schutz sensibler Gesundheitsdaten hat höchste Priorität (**Privacy-by-Desi
 ## Hinweis (Non-SaMD)
 
 EssReise dient ausschliesslich der persönlichen Orientierung und Selbstorganisation im Ernährungsalltag. Die App stellt **keine medizinischen Diagnosen**, gibt keine Therapieempfehlungen und ersetzt keine ärztliche Abklärung oder Ernährungsberatung. Alle Lebensmittel-Einstufungen basieren auf individuellen Eingaben und Erfahrungen der Nutzenden.
-```[cite: 1, 2]
-
-
